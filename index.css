@@ -1,0 +1,268 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+:root{
+    ---margin-bottom : 20px;
+    ---bg-color:#e7fafe;
+}
+
+header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 2px solid rgb(242, 230, 230);
+    padding: 1em 4em;
+}
+header nav ul{
+    display: flex;
+    gap: 2em;
+    list-style: none;
+
+}
+.btn img{
+    padding-left: 10px;
+
+}
+li a{
+    text-decoration: none;
+    color: black;
+}
+li a:hover{
+    color: #e7fafe;
+}
+
+main{
+    padding-top: 20px;
+    display: flex;
+    gap: 1em;
+
+}
+.main-container{
+    display: flex;
+    position: relative;
+
+}
+.left{
+    background-color: var(---bg-color);
+            padding: 30px 20px;
+            width: 100%;
+            border-radius: 25px 0 0 25px;
+
+}
+#hot-recipe{
+    background-color: #fff;
+    padding: 10px;
+    border-radius: 20px;
+}
+.left h3{
+    font-size: 3.6em;
+    padding: 15px 0;
+}
+.left p{
+    line-height: 20px;
+    color: rgb(134, 130, 130);
+}
+.break img{
+    width: 7.5em;
+    height: auto;
+    padding: 25px 0;
+    margin-right: 10px;
+
+}
+.profile{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 10em;
+}
+.profile img{
+    width: 10em;
+
+}
+.badge{
+    position:absolute ;
+    bottom: 50%;
+    left: 40%;
+}
+section{
+    padding: 3.5em;
+}
+.cate-btn{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-bottom: 20px;
+}
+.cate-btn h2{
+    font-size: 2em;
+    font-family: sans-serif;
+}
+.cate-btn button{
+    font-size: .9em;
+    font-family: sans-serif;
+    padding: 7px;
+    background-color: var(---bg-color);
+    border: none;
+    border-radius: 5px;
+}
+.cate-img{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.simple-tasty{
+    padding-top: 3.5em;
+}
+.simple-tasty h3{
+    font-size: 2em;
+    text-align: center;
+}
+.simple-tasty p{
+    font-size: .9em;
+    text-align: center;
+    margin: .5em 25em 2em 25em;
+}
+.simple-tasty-img{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    row-gap: 30px;
+}
+.simple-tasty-img img{
+  width: 95%;
+}
+.kitchen-container{
+    margin: 3.5em 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1em;
+}
+.left-kitchen h3{
+    font-size: 2.6em;
+    font-weight: 600;
+    font-family: sans-serif;
+}
+.left-kitchen p{
+    font-size: .9em;
+    font-weight: 100;
+    color: rgb(133, 131, 131);
+    padding: 2em 0;
+}
+.left-kitchen button{
+    font-size: 1em;
+    font-weight: 100;
+    background-color: rgb(8, 8, 8);
+    margin-top: 5em ;
+    padding:  10px;
+    border-radius: 10px;
+}
+.left-kitchen button a{
+        color: #fff;
+        text-decoration: none;
+
+}
+.right-kitchen img{
+width: 40em;
+height: 90vh;
+}
+.checkout-container{
+        padding:0 3.5em;
+    background-image: conic-gradient(#c9eef5 , #1d6b1d, #ed4949ec , #f3e765 );
+    /* background-color: black; */
+}
+.checkout-img{
+    display: flex;
+    align-items: center;
+    gap: .5em;
+}
+
+
+
+/* media queries */
+@media (max-width: 786px) {
+    header{
+        background-color: aqua;
+    }
+    .doNotDisplayOnMobile{
+        display: none;
+    }
+    header nav ul{
+    gap: 0em;
+    }
+
+    header{
+    padding: 1em 1em;
+    }
+    main{
+    text-align: center;
+}
+#hot-recipe{
+    padding: 5px;
+}
+.left{
+            border-radius: 0 0 0 0;
+
+}
+.left h3{
+    font-size: 2.6em;
+    padding: 15px 0;
+}
+.break img{
+    width: 5.5em;
+}
+.profile{
+    margin-top: 2em;
+}
+.profile img{
+    width: 6em;
+
+}
+.cate-img{
+    display: block;
+}
+.simple-tasty p{
+    font-size: .9em;
+    text-align: center;
+    margin: .5em 1em 2em 1em;
+}
+.kitchen-container{
+    margin: 3.5em 0;
+    display: block;
+    gap: 0em;
+}
+.right-kitchen img{
+    text-align: center;
+width: 100%;
+height: 70vh;
+}
+section{
+    padding: .5em;
+}
+.simple-tasty-img {
+ display: block;
+ text-align: center;
+    row-gap: 20px;
+}
+.simple-tasty-img img{
+  width: 60%;
+}
+.checkout-img{
+    display: block;
+    gap: .5em;
+}
+.checkout-img img{
+    width: 100%;
+    height: 50%;
+}
+}   
+@media (min-width: 786px) {
+  
+    .DisplayOnMobile{
+        display: none;
+    }
+    
+}
